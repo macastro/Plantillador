@@ -1,0 +1,12 @@
+﻿/SI.WebApi/bin/
+bin
+obj
+/.idea
+/.vs
+/.claude
+/packages
+/SI.WebApi/*.user
+/SI.WebApi/Documents
+/*.user
+/SI.TrabajoWeb/*.user
+/SI.TrabajoWeb/Properties/PublishProfiles/wa-p-prevent-api - Web Deploy.pubxml.user
